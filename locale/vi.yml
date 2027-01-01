@@ -1,0 +1,8 @@
+datlechin-katex:
+  admin:
+    settings:
+      single_dollar_help: "Tắt nếu giá tiền trong bài viết bị nhận nhầm là công thức. $$...$$, \\(...\\) và \\[...\\] luôn dùng được."
+      single_dollar_label: Dùng $...$ cho công thức trong câu
+  forum:
+    composer:
+      formula_tooltip: Chèn công thức
