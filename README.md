@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of datlechin/flarum-katex.** Not for installation: use [Packagist](https://packagist.org/packages/datlechin/flarum-katex) or the [upstream repository](https://github.com/datlechin/flarum-katex).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/datlechin-flarum-katex/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/datlechin-flarum-katex/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2027-01-01 | `^2.1` | [Browse](https://github.com/flarchive/datlechin-flarum-katex/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/datlechin-flarum-katex.json](https://github.com/flarchive/archive-index/blob/main/packages/datlechin-flarum-katex.json)
 
